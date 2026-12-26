@@ -1,0 +1,1 @@
+terraform import o2switch_gpg_public_key.example 0123456789ABCDEF

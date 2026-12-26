@@ -1,0 +1,1 @@
+terraform import o2switch_git_repository.website repositories/website

@@ -1,0 +1,1 @@
+terraform import o2switch_email_account.mailbox terraform@example.com

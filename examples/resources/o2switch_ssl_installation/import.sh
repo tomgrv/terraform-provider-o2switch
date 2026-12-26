@@ -1,0 +1,1 @@
+terraform import o2switch_ssl_installation.main example.com
