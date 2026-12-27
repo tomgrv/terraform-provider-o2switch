@@ -101,7 +101,7 @@ go generate ./...  # after a change to a schema or an example
 
 Tests that need `TF_ACC=1` create and delete real objects. Never run them against an account you use.
 
-To publish a version, set the `GPG_PRIVATE_KEY` and `GPG_PASSPHRASE` secrets, then push a `v*` tag.
+To publish a version, set the `GPG_PRIVATE_KEY` and `GPG_PASSPHRASE` secrets in the `production` environment, then push a `v*` tag.
 
 ## License
 
