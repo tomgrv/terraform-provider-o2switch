@@ -1,0 +1,1 @@
+terraform import o2switch_api_token.automation terraform-automation

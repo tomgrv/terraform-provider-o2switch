@@ -1,0 +1,1 @@
+terraform import o2switch_boxtrapper_settings.support support@example.com

@@ -1,0 +1,1 @@
+terraform import o2switch_mysql_database.database sc1john1234_database

@@ -1,0 +1,3 @@
+data "o2switch_directory_privacy" "downloads" {
+  directory = "public_html/downloads"
+}

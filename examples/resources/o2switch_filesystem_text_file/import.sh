@@ -1,0 +1,1 @@
+terraform import o2switch_filesystem_text_file.robots public_html/robots.txt
