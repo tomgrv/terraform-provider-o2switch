@@ -1,0 +1,1 @@
+terraform import o2switch_mime_type.manifest application/manifest+json

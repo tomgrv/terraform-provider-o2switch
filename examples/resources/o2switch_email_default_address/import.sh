@@ -1,0 +1,1 @@
+terraform import o2switch_email_default_address.main example.com

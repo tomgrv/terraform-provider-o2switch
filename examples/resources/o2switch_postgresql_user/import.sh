@@ -1,0 +1,1 @@
+terraform import o2switch_postgresql_user.user sc1john1234_user

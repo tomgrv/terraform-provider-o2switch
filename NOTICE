@@ -1,0 +1,22 @@
+terraform-provider-o2switch
+
+This repository is a combined work under two licenses.
+
+1. Mozilla Public License 2.0 (LICENSES/MPL-2.0.txt)
+
+   main.go, tools/, internal/, examples/, docs/data-sources/, docs/resources/,
+   docs/index.md, .goreleaser.yml, .golangci.yml and
+   terraform-registry-manifest.json derive from terraform-provider-cpanel by
+   Loic Boursin, Copyright (c) 2021 HashiCorp, Inc. and contributors.
+
+   Source:   https://github.com/LoicBoursin/terraform-provider-cpanel
+   Version:  1.0.1, commit 92345f336763ac917cd72ac6a23a27540ac47c73
+   Changes:  renamed for o2switch, plus new resources and data sources.
+
+2. MIT License
+
+   Everything else is under LICENSE.
+
+   internal/provider/uapi_readonly_functions.txt is extracted from
+   api-index.json of o2switch-cli, Copyright (c) 2026 pyxl-dev, MIT License:
+   https://github.com/pyxl-dev/o2switch-cli

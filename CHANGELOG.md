@@ -1,35 +1,20 @@
 # Changelog
 
-## 0.1.0 (2026-12-13)
+## 0.1.0 (2026-12-28)
 
-*Commits from: f1c50c5763cd07e96d67547a48896898d37b26bd..HEAD*
+*Commits from: 100128575f6f8d8993f21268c729a360183a145c..HEAD*
 
-### 📂 Unscoped changes
+### 📦 provider changes
 
-#### Other changes
+#### Features
 
-- 🔧 🏷️ add the parked label and clarify priority labels (#11)
-### 📦 deps changes
-
-#### Other changes
-
-- Bump the github-actions group across 1 directory with 4 updates (#5)
-
-### 📦 template changes
+- add o2switch terraform provider (#2)
 
 #### Other changes
 
-- 👷 build and start the default template in CI (#6)
-- 💄 Give workflows readable names and regroup PR checks (#9)
-- 📚️ Add agent governance structure (#8)
-- 🔧 🔖 release default template to main (#2)
-
-### 📦 workflows changes
-
-#### Other changes
-
-- 👷 🔧 sync copied workflows from devcontainer-features (#7)
+- read signing secrets from the production environment (#4)
+- 👷 release through git-flow and publish the created tag (#5)
 
 
 ---
-*Generated on 2026-12-13 by [tomgrv/devcontainer-features](https://github.com/tomgrv/devcontainer-features)*
+*Generated on 2026-12-28 by [tomgrv/devcontainer-features](https://github.com/tomgrv/devcontainer-features)*

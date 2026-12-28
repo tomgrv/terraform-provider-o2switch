@@ -1,0 +1,1 @@
+terraform import o2switch_email_mailing_list.announcements announcements@example.com

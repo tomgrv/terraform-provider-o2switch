@@ -1,0 +1,1 @@
+terraform import o2switch_notification_preferences.account account

@@ -1,0 +1,1 @@
+terraform import o2switch_email_account_suspension.mailbox terraform@example.com

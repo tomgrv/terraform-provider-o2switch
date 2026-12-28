@@ -1,0 +1,1 @@
+terraform import o2switch_email_auto_responder.away away@example.com

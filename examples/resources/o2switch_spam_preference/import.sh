@@ -1,0 +1,1 @@
+terraform import o2switch_spam_preference.required_score required_score
