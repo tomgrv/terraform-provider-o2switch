@@ -20,7 +20,7 @@ Manage an [o2switch](https://www.o2switch.fr) hosting account with Terraform: do
 
     ```sh
     go install .
-    cat > ~/.o2switch.tfrc <<EOF
+    cat > ~/.o2switch.tfrc << EOF
     provider_installation {
       dev_overrides { "tomgrv/o2switch" = "$(go env GOPATH)/bin" }
       direct {}
@@ -95,13 +95,13 @@ The PHP version selector of o2switch is not covered: o2switch does not document 
 Target `develop`. Go and Terraform are required.
 
 ```sh
-go test ./...      # mock servers only, no account needed
-go generate ./...  # after a change to a schema or an example
+go test ./...     # mock servers only, no account needed
+go generate ./... # after a change to a schema or an example
 ```
 
 Tests that need `TF_ACC=1` create and delete real objects. Never run them against an account you use.
 
-To publish a version, set the `GPG_PRIVATE_KEY` and `GPG_PASSPHRASE` secrets in the `production` environment, then push a `v*` tag.
+To publish a version, set the `GPG_PRIVATE_KEY` and `GPG_PASSPHRASE` secrets in the `production` environment, then run the `Release Prod` workflow. It computes the version from the commit messages (GitVersion), updates `CHANGELOG.md`, merges `develop` into `main` and creates the tag. `Publish Provider` then builds and signs the binaries. Do not create version tags by hand.
 
 ## License
 
